@@ -3,7 +3,7 @@
 
 package:
   name: r-rcsf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 01ae51810febb5f64cc2b88f42867c895be860b3335201edb0adb1d7343e54c2
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
